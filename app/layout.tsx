@@ -18,8 +18,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Happy Valentine L",
-  description: "A special Valentine's gift for L ❤️",
+  title: "birthday gendud",
+  description: "A special birthday's gift for pacarku gendud ❤️",
 };
 
 export default function RootLayout({
